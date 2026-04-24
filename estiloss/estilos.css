@@ -1,0 +1,47 @@
+
+.imagen-carrusel {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+}
+#colorr{
+        background-color: rgba(71, 83, 93, 0.496);
+}
+.titulodecarrusel{
+    padding: 20px;
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.parafodecarrusel{
+    padding: 10px;
+    font-weight: 10px;
+    font-size: 20px;
+
+}
+body{
+    display: grid;
+    grid: 50px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 5fr 4fr 2fr;
+    grid-template-areas: "titulo"
+                        "carusel"
+                        "carta1"
+                        "footer";
+}
+.header{
+    grid-area: titulo;
+}
+.carusel{
+    grid-area: carusel;
+}
+.carta1{
+    grid-area: carta1;
+}
+.footer{
+    grid-area: footer;
+}
+.imagen-historia{
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+}
